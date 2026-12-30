@@ -1,3 +1,5 @@
+https://github-readme-stats.vercel.app/api?username=banzazamokuhle-cpu&show_icons=true&theme=tokyonight
+
 Hi, I'm Zamokuhle Banele Ntuli 👋
 
 💻 ICT Applications Development Student | Aspiring Software Developer
@@ -30,7 +32,8 @@ I'm an ICT Applications Development student passionate about technology, softwar
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
-📂 Projects
+ 
+ 📂 Projects
 
 - SmartSave Student Hub – A student financial management and learning application.
 - SwiftMove Logistics – A logistics management system.
